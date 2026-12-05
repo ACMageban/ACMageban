@@ -1,9 +1,8 @@
 <details>
 <summary>中文</summary>
 
-# 魔封
+我的ID是“魔法封号目录”的缩写，后者来自《魔法禁书目录》。
 
-ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》。
 主要通过纸质书学习。
 
 ### 外设
@@ -22,9 +21,7 @@ ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》�
 
 </details>
 
-# Mageban
-
-It abbreviates *A Certain Magical Banneret*, a nod to *A Certain Magical Index*. 
+Profile name abbreviates *A Certain Magical Banneret*, a nod to *A Certain Magical Index*. 
 
 I learn mostly from printed books. 
 
