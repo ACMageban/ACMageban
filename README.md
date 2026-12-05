@@ -4,6 +4,7 @@
 # 魔封
 
 ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》；头像来自伊涅芙（或薇尔琪塔，《原神》）。
+
 主要通过纸质书学习。
 
 ### 外设
@@ -25,6 +26,7 @@ ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》�
 # Mageban
 
 It abbreviates *A Certain Magical Banneret* , a nod to *A Certain Magical Index*. Avatar is Ineffa (or factually Birgitta, from *Genshin Impact* ). 
+
 I learn mostly from printed books. 
 
 ### My Peripherals
