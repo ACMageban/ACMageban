@@ -3,7 +3,8 @@
 
 # 魔封
 
-ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》；主要通过纸质书学习。
+ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》。
+主要通过纸质书学习。
 
 ### 外设
 
@@ -13,7 +14,7 @@ ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》�
 
 围棋 / 同人小说（及其译介） / 插画 / 欧陆哲学 / 西方马克思主义 / 生物学
 
-写作是人生的一种自举调试。此外，我作为一名考据者在游戏社区活动。
+<sub><code>写作是人生的一种自举调试。</code></sub>
 
 ---
 
@@ -23,7 +24,9 @@ ID 是“魔法封号目录”的缩写，后者来自《魔法禁书目录》�
 
 # Mageban
 
-It abbreviates *A Certain Magical Banneret*, a nod to *A Certain Magical Index*. I learn mostly from printed books. 
+It abbreviates *A Certain Magical Banneret*, a nod to *A Certain Magical Index*. 
+
+I learn mostly from printed books. 
 
 ### My Peripherals
 
@@ -33,7 +36,7 @@ It abbreviates *A Certain Magical Banneret*, a nod to *A Certain Magical Index*.
 
 go(weiqi) / fanon fiction & translation / illustration / continental philosophy / western marxism / biology 
 
-Isn't writing also a kind of bootstrapping - debugging yourself into being? Besides, I do lore research in game communities. 
+<sub><code>Isn't writing also a kind of bootstrapping - debugging yourself into being? </code></sub>
 
 ---
 
